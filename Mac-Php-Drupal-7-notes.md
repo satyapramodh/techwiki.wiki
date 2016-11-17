@@ -61,6 +61,9 @@ Allow auto url aliasing via a new module
 
 ###################################################
 
+## Image styles
+- add new image styles with options to `resize`, `crop`, `desaturate`, `rotate`
+
 ###################################################
 
 ###################################################
