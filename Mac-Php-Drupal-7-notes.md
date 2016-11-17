@@ -1,4 +1,4 @@
-### This wiki is a tl;dr of this [youtube tutorial](https://www.youtube.com/playlist?list=PL15BE2E8313A4E809)
+# This wiki is a tl;dr of this [youtube tutorial](https://www.youtube.com/playlist?list=PL15BE2E8313A4E809)
 
 ## Tutorial to setup AMP on Mac
 
