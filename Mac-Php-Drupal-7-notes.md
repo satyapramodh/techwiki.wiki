@@ -12,12 +12,12 @@
 - Copy `/drupal/sites/default/default.settings.php` to `/drupal/sites/default/settings.php` with `666` permissions so drupal can write to it
 - Create a `/files` folder at the same location with `777` permissions
 - Visit the drupal site on the browser so it will start the setup. (setup needs a db name to be setup from phpmyadmin before hand)
-- After it finishes, u can check the site in the browser. Make sure to turn the settings.php file permissions back to +644 so only you can write to it.
+- After it finishes, u can check the site in the browser. Make sure to turn the `settings.php` file permissions back to `644` so only you can write to it.
 
 ###################################################
 ## Step 2:
 - Make sure clean urls is enabled
-- Clean urls means handling html pushstate
+- Clean urls means handling `html pushstate`
 
 ###################################################
 ## Theme:
@@ -37,7 +37,7 @@ Explore the navbar, create new content type
 
 ## Url aliasing
 Allow auto url aliasing via a new module
-- Module: Pathauto -  has token module dependency
+- **Module:** `Pathauto` -  has token module dependency
 
 ###################################################
 
@@ -48,14 +48,14 @@ Allow auto url aliasing via a new module
 
 ## Menus
 - menu hierarchy customization, adding new menus
-- Module: menu block
+- **Module:** menu block
 
 ###################################################
 
 ## Update module
 - make sure we set/unset maintenance mode
 - replace the module folder with the newer version
-- /update.php - update db with changes in the module
+- `/update.php` - update db with changes in the module
 
 ###################################################
 
