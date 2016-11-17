@@ -22,17 +22,24 @@ clean urls means handling html pushstate
 
 ###################################################
 download omega theme and set it as default
+
 ###################################################
+
 copy the subtheme from starterkits folder and update the .info file with the new theme details
 also update css file names to theme name (needed for omega themes)
+
 ###################################################
+
 explore the navbar, create new content type
 project
 - add tags field
 - add image field, set display size for image
+
 ###################################################
+
 url aliasing
 allow auto url aliasing via a new module
+
 ###################################################
 ###################################################
 ###################################################
