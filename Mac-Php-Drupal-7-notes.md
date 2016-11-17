@@ -24,7 +24,7 @@
 ###################################################
 ## Theme:
 - Download omega theme and set it as default
-- copy the subtheme from starterkits folder and update the .info file with the new theme details
+- Copy the subtheme from starterkits folder and update the .info file with the new theme details
 also update css file names to theme name (needed for omega themes)
 
 ###################################################
@@ -32,8 +32,8 @@ also update css file names to theme name (needed for omega themes)
 
 Explore the navbar, create new content type
 `project`
-- add tags field
-- add image field, set display size for image
+- Add tags field
+- Add image field, set display size for image
 
 ###################################################
 
@@ -44,25 +44,26 @@ Allow auto url aliasing via a new module
 ###################################################
 
 ## Blocks
-- customize blocks to show up on different pages using wildcards
+- Customize blocks to show up on different pages using wildcards
 
 ###################################################
 
 ## Menus
-- menu hierarchy customization, adding new menus
+- Menu hierarchy customization, adding new menus
 - **Module:** [Menu block](https://www.drupal.org/project/menu_block)
 
 ###################################################
 
 ## Update module
-- make sure we set/unset maintenance mode
-- replace the module folder with the newer version
+- Make sure we set/unset maintenance mode
+- Replace the module folder with the newer version
 - `/update.php` - update db with changes in the module
 
 ###################################################
 
 ## Image styles
-- add new image styles with options to `resize`, `crop`, `desaturate`, `rotate`
+- Add new image styles with options to `resize`, `crop`, `desaturate`, `rotate`, `scale`
+-- P.S Drupal uses GD toolkit (uses imagemagick internally?)
 
 ###################################################
 
