@@ -1,60 +1,58 @@
-https://coolestguidesontheplanet.com/get-apache-mysql-php-and-phpmyadmin-working-on-osx-10-11-el-capitan/
+## Tutorial to setup AMP on Mac
 
-After setup of XAMPP/MAMP/AMP (from the above blog post)
+[Get apache mysql php and phpmyadmin working on osx 10.11 el capitan](https://coolestguidesontheplanet.com/get-apache-mysql-php-and-phpmyadmin-working-on-osx-10-11-el-capitan/)
 
-###################################################
 
-Step 1:
-download drupal 7 zip, and copy its contents into /username/Sites
-
-copy /drupal/sites/default/default.settings.php to /drupal/sites/default/settings.php with +666 permissions so drupal can write to it
-
-create a /files folder at the same location with +777 permissions
-
-visit the drupal site on the browser so it will start the setup. (setup needs a db name to be setup from phpmyadmin before hand)
-
-after it finishes, u can check the site in the browser. Make sure to turn the settings.php file permissions back to +644 so only you can write to it.
-
-###################################################
-Step 2:
-make sure clean urls is enabled
-clean urls means handling html pushstate
-
-###################################################
-download omega theme and set it as default
+*After setup of XAMPP/MAMP/AMP (from the above blog post)*
 
 ###################################################
 
-copy the subtheme from starterkits folder and update the .info file with the new theme details
+## Step 1:
+- Download drupal 7 zip, and copy its contents into /username/Sites
+- Copy `/drupal/sites/default/default.settings.php` to `/drupal/sites/default/settings.php` with `666` permissions so drupal can write to it
+- Create a `/files` folder at the same location with `777` permissions
+- Visit the drupal site on the browser so it will start the setup. (setup needs a db name to be setup from phpmyadmin before hand)
+- After it finishes, u can check the site in the browser. Make sure to turn the settings.php file permissions back to +644 so only you can write to it.
+
+###################################################
+## Step 2:
+- Make sure clean urls is enabled
+- Clean urls means handling html pushstate
+
+###################################################
+## Theme:
+- Download omega theme and set it as default
+- copy the subtheme from starterkits folder and update the .info file with the new theme details
 also update css file names to theme name (needed for omega themes)
 
 ###################################################
+## Navbar
 
-explore the navbar, create new content type
-project
+Explore the navbar, create new content type
+`project`
 - add tags field
 - add image field, set display size for image
 
 ###################################################
 
-url aliasing
-allow auto url aliasing via a new module
+## Url aliasing
+Allow auto url aliasing via a new module
 - Module: Pathauto -  has token module dependency
 
 ###################################################
 
-Blocks
+## Blocks
 - customize blocks to show up on different pages using wildcards
 
 ###################################################
 
-menus
+## Menus
 - menu hierarchy customization, adding new menus
 - Module: menu block
 
 ###################################################
 
-Update module
+## Update module
 - make sure we set/unset maintenance mode
 - replace the module folder with the newer version
 - /update.php - update db with changes in the module
