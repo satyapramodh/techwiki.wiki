@@ -1,3 +1,5 @@
+### This wiki is a tl;dr of this [youtube tutorial](https://www.youtube.com/playlist?list=PL15BE2E8313A4E809)
+
 ## Tutorial to setup AMP on Mac
 
 [Get apache mysql php and phpmyadmin working on osx 10.11 el capitan](https://coolestguidesontheplanet.com/get-apache-mysql-php-and-phpmyadmin-working-on-osx-10-11-el-capitan/)
