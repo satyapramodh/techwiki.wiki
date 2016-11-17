@@ -71,7 +71,7 @@ Allow auto url aliasing via a new module
 - Install the editor to use Microsoft word like editor.
 - **Module:** [WYSIWYG](https://www.drupal.org/project/wysiwyg)
 - After enabling the module, visit its configuration and download the popular `CKEditor`
-- **`Note`** If you get the error that version cannot be detected, do this: 
+- **`Note`** If you get the error that version cannot be detected, do this
 - Go to `/modules/wysiwyg/editors/ckeditor.inc`, at line `83`
 - 
 `if (preg_match('@version:\'(?:CKEditor )?([\d\.]+)(?:.+revision:\'([\d]+))?@', $line, $version)) {`
