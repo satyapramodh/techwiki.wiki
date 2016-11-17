@@ -37,7 +37,7 @@ Explore the navbar, create new content type
 
 ## Url aliasing
 Allow auto url aliasing via a new module
-- **Module:** `Pathauto` -  has token module dependency
+- **Module:** [Pathauto](https://www.drupal.org/project/pathauto)
 
 ###################################################
 
@@ -48,7 +48,7 @@ Allow auto url aliasing via a new module
 
 ## Menus
 - menu hierarchy customization, adding new menus
-- **Module:** menu block
+- **Module:** [Menu block](https://www.drupal.org/project/menu_block)
 
 ###################################################
 
