@@ -41,6 +41,10 @@ url aliasing
 allow auto url aliasing via a new module
 
 ###################################################
+
+Blocks
+- customize blocks to show up on different pages using wildcards
+
 ###################################################
 ###################################################
 ###################################################
