@@ -46,6 +46,10 @@ Blocks
 - customize blocks to show up on different pages using wildcards
 
 ###################################################
+
+menus
+- menu hierarchy customization, adding new menus
+
 ###################################################
 ###################################################
 ###################################################
