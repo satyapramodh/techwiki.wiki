@@ -87,6 +87,12 @@ Allow auto url aliasing via a new module
 [Source](https://www.drupal.org/node/1069012#comment-8483733)
 
 ###################################################
+
+## Contact form
+
+- **Module:** [Webform](https://www.drupal.org/project/webform)
+- Can create really customizable contact forms, with different settings for each recipient, customizable form fields, etc
+
 ###################################################
 ###################################################
 ###################################################
