@@ -39,6 +39,7 @@ project
 
 url aliasing
 allow auto url aliasing via a new module
+- Module: Pathauto -  has token module dependency
 
 ###################################################
 
@@ -49,6 +50,7 @@ Blocks
 
 menus
 - menu hierarchy customization, adding new menus
+- Module: menu block
 
 ###################################################
 ###################################################
