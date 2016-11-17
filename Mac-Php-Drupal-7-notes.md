@@ -53,7 +53,14 @@ menus
 - Module: menu block
 
 ###################################################
+
+Update module
+- make sure we set/unset maintenance mode
+- replace the module folder with the newer version
+- /update.php - update db with changes in the module
+
 ###################################################
+
 ###################################################
 
 ###################################################
