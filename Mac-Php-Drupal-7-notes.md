@@ -94,6 +94,11 @@ Allow auto url aliasing via a new module
 - Can create really customizable contact forms, with different settings for each recipient, customizable form fields, etc
 
 ###################################################
+
+## Views
+
+- **Module:** [Views](https://www.drupal.org/project/views), [Ctools - Chaos Tools](https://www.drupal.org/project/ctools)
+
 ###################################################
 ###################################################
 ###################################################
