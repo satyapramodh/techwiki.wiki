@@ -98,6 +98,23 @@ Allow auto url aliasing via a new module
 ## Views
 
 - **Module:** [Views](https://www.drupal.org/project/views), [Ctools - Chaos Tools](https://www.drupal.org/project/ctools)
+- `block view`, `page view`
+- content filters within a block
+- handle contextual filters in block views by assigning values to different fields (this will enable selective content via internal WHERE clauses)
+
+## IMCE - Image upload
+
+- **Module** [IMCE](https://www.drupal.org/project/imce), [IMCE Bridge](https://www.drupal.org/project/imce_wysiwyg)
+- Upload images via imce within the Wysiwyg editor
+
+## Updating Drupal Core
+
+- `Backup` the old drupal folder
+- download the new drupal version
+- replace all folders `except Sites`
+- run update at `/update.php`
+
+
 
 ###################################################
 ###################################################
