@@ -114,9 +114,13 @@ Allow auto url aliasing via a new module
 - replace all folders `except Sites`
 - run update at `/update.php`
 
-
-
 ###################################################
+
+## reCaptcha
+
+- **Module** - [reCaptcha](https://www.drupal.org/project/recaptcha)
+- In recaptcha settings, provide form id that you want recaptcha to show up in!
+
 ###################################################
 ###################################################
 ###################################################
