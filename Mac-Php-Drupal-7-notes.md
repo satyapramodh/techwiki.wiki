@@ -120,6 +120,7 @@ Allow auto url aliasing via a new module
 
 - **Module** - [reCaptcha](https://www.drupal.org/project/recaptcha)
 - In recaptcha settings, provide form id that you want recaptcha to show up in!
+- `Form id error`: If you face form id error, make sure the `-` is changed to `_`.
 
 ###################################################
 ###################################################
