@@ -104,15 +104,15 @@ Allow auto url aliasing via a new module
 
 ## IMCE - Image upload
 
-- **Module** [IMCE](https://www.drupal.org/project/imce), [IMCE Bridge](https://www.drupal.org/project/imce_wysiwyg)
+- **Module:** [IMCE](https://www.drupal.org/project/imce), [IMCE Bridge](https://www.drupal.org/project/imce_wysiwyg)
 - Upload images via imce within the Wysiwyg editor
 
 ## Updating Drupal Core
 
 - `Backup` the old drupal folder
-- download the new drupal version
-- replace all folders `except Sites`
-- run update at `/update.php`
+- Download the new drupal version
+- Replace all folders `except Sites`
+- Run update at `/update.php`
 
 ###################################################
 
@@ -123,6 +123,12 @@ Allow auto url aliasing via a new module
 - `Form id error`: If you face form id error, make sure the `-` is changed to `_`.
 
 ###################################################
+
+## Tip:
+
+- **Module:** [Module Filter](https://www.drupal.org/project/module_filter)
+- New UI for modules with search and filters
+
 ###################################################
 ###################################################
 ###################################################
