@@ -130,6 +130,10 @@ Allow auto url aliasing via a new module
 - New UI for modules with search and filters
 
 ###################################################
+
+## Slideshow
+
+- **Module:** [Views Slideshow](https://www.drupal.org/project/views_slideshow), [Flex Slider](https://www.drupal.org/project/flexslider)
 ###################################################
 ###################################################
 ###################################################
