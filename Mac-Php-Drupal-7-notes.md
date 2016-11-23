@@ -133,7 +133,10 @@ Allow auto url aliasing via a new module
 
 ## Slideshow
 
-- **Module:** [Views Slideshow](https://www.drupal.org/project/views_slideshow), [Flex Slider](https://www.drupal.org/project/flexslider)
+- **Module:** [Views Slideshow](https://www.drupal.org/project/views_slideshow), [Flex Slider](https://www.drupal.org/project/flexslider), [FlexSlider Views](https://www.drupal.org/project/flexslider_views_slideshow)
+- To use Flex slider as a `Views Slider`, we need the `flexslider_views_slideshow` module as well.
+
+
 ###################################################
 ###################################################
 ###################################################
