@@ -1,8 +1,13 @@
 <pre>
 alias gs='git status'
-alias gf='git fetch'
-alias gb='git branch'
-alias gprom='git pull -r origin master'
-alias gcm='git checkout master'
-alias grm='git rebase -i master'
+alias gb='git branch' 
+alias gf='git fetch' 
+alias gap='git add -p' 
+alias gal='git add .' 
+alias gall='git add . --all' 
+alias glog='git log' 
+alias gpo='git push origin' 
+alias gpom='git push origin master' 
+alias gprom='git pull -r origin master' 
+alias gcm='git checkout master' 
 </pre>  
