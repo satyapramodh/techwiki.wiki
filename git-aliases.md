@@ -9,5 +9,6 @@ alias glog='git log'
 alias gpo='git push origin' 
 alias gpom='git push origin master' 
 alias gprom='git pull -r origin master' 
-alias gcm='git checkout master' 
+alias gckm='git checkout master' 
+alias gcm='git commit -m $1'
 </pre>  
