@@ -12,3 +12,7 @@ alias gprom='git pull -r origin master'
 alias gckm='git checkout master' 
 alias gcm='git commit -m $1'
 </pre>  
+
+Git rebase `ours`, `theirs`
+
+https://stackoverflow.com/questions/8146289/how-to-get-their-changes-in-the-middle-of-conflicting-git-rebase
