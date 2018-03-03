@@ -7,3 +7,9 @@
 # Daily Bing wallpaper
 
     http://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1
+
+# Tap on touchpad issue - 16.04 LTS
+
+https://askubuntu.com/questions/971517/synaptics-touchpad-tap-to-click-is-not-working-in-ubuntu-16-04-lts-gnome/971519
+
+   `gsettings set org.gnome.desktop.peripherals.touchpad tap-to-click true`
