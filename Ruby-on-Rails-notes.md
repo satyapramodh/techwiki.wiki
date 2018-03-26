@@ -6,6 +6,8 @@ sudo apt-get install libmysqlclient-dev
 For Curb error
 sudo apt-get install libcurl4-openssl-dev
 
+PG issues encoding issues
+https://stackoverflow.com/questions/16736891/pgerror-error-new-encoding-utf8-is-incompatible#_=_
 
 For PG restore
 pg_restore -U db_user -n public -c -1 -d db_name 123.dump
