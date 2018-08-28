@@ -11,6 +11,9 @@ alias gpom='git push origin master'
 alias gprom='git pull -r origin master' 
 alias gckm='git checkout master' 
 alias gcm='git commit -m $1'
+alias gck='git checkout $1'
+alias gbd='git branch -D $1'
+alias gckb='git checkout -b $1'
 </pre>  
 
 Git rebase `ours`, `theirs`
