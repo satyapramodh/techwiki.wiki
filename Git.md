@@ -14,6 +14,8 @@ alias gcm='git commit -m $1'
 alias gck='git checkout $1'
 alias gbd='git branch -D $1'
 alias gckb='git checkout -b $1'
+alias gstsh='git stash'
+alias gstshp='git stash pop'
 </pre>  
 
 Git rebase `ours`, `theirs`
