@@ -21,3 +21,6 @@ alias gstshp='git stash pop'
 Git rebase `ours`, `theirs`
 
 https://stackoverflow.com/questions/8146289/how-to-get-their-changes-in-the-middle-of-conflicting-git-rebase
+
+changes to .gitconfig if github is not then only git hosting site you use:
+https://bl.ocks.org/rosswd/e1afd2b0b0d515517eac
