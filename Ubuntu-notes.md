@@ -17,3 +17,7 @@ https://askubuntu.com/questions/971517/synaptics-touchpad-tap-to-click-is-not-wo
 # Monitor tools
 top, htop, iotop, sysstat, iostat
 
+# Tmux
+
+https://lukaszwrobel.pl/blog/tmux-tutorial-split-terminal-windows-easily/
+
